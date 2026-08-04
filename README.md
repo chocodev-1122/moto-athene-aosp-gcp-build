@@ -23,12 +23,12 @@ For developers and enthusiasts looking for a hassle-free experience without spin
 *(Add your screenshots of the bootloader, TWRP, and the final flashed OS here)*
 
 <p align="center">
-  <img src="assets/screenshots/bootloader.png" width="30%" />
-  <img src="assets/screenshots/twrp1.png" width="30%" /> 
-  <img src="assets/screenshots/twrp2.png" width="30%" />
-  <img src="assets/screenshots/build1.png" width="30%" />
-  <img src="assets/screenshots/build2.png" width="30%" />
-  <img src="assets/screenshots/android9.png" width="30%" />
+  <img src="assets/screenshots/bootloader.jpg" width="30%" />
+  <img src="assets/screenshots/twrp1.jpg" width="30%" /> 
+  <img src="assets/screenshots/twrp2.jpg" width="30%" />
+  <img src="assets/screenshots/build1.jpg" width="30%" />
+  <img src="assets/screenshots/build2.jpg" width="30%" />
+  <img src="assets/screenshots/android9.jpg" width="30%" />
 </p>
 
 ## ⚙️ Installation & Flashing Guide
