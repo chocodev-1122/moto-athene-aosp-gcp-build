@@ -32,7 +32,6 @@ For developers and enthusiasts looking for a hassle-free experience without spin
 </p>
 
 ## ⚙️ Installation & Flashing Guide
-For a comprehensive, step-by-step flashing guide, please refer to the full documentation provided in the file **"Installing LineageOS on Moto G4 Plus.pdf"** located in the `/docs` folder[cite: 1].
 
 ### Quick Start (Linux / ADB Sideload)
 If you are flashing the pre-compiled binaries locally, follow this strict sequence:
@@ -41,4 +40,4 @@ If you are flashing the pre-compiled binaries locally, follow this strict sequen
 2. **Flash a 64-bit Recovery:** The Athene originally shipped with a 32-bit OS. You must flash a modern 64-bit TWRP recovery image to parse the 64-bit ROM code and prevent `ERROR: 255` architecture mismatches[cite: 1].
 3. **Format Data:** Boot into TWRP and completely format the data partition (typing `yes` to confirm) to destroy the default factory encryption[cite: 1].
 4. **ADB Sideload:** From your local Linux terminal, push the compiled ROM and the ARM64 Google Apps package directly to the device via `adb sideload`[cite: 1].
-5. **Final Cleanup:** Wipe the Dalvik/ART Cache before rebooting; this forces the new OS to compile completely fresh code optimized specifically for your hardware[cite: 1].
+5. **Final Cleanup:** Wipe the Dalvik/ART Cache before rebooting; this forces the new OS to compile completely fresh code optimized specifically for your hardware.
