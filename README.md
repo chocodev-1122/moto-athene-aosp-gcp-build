@@ -17,7 +17,7 @@ To bypass local hardware constraints and drastically reduce compilation times, t
 ## 📦 Beginner-Friendly Pre-Compiled Binaries
 For developers and enthusiasts looking for a hassle-free experience without spinning up a GCP instance to compile from source, pre-compiled `.zip` binaries are provided. 
 
-👉 **[Download the Latest Compiled Releases Here](#)** *(Link this to your GitHub Releases tab)*
+👉 **[Download the Latest Compiled Releases Here](https://sourceforge.net/projects/moto-g4-plus/files/AOSiP/arm64/)** 
 
 ## 📸 Deployment Screenshots
 *(Add your screenshots of the bootloader, TWRP, and the final flashed OS here)*
